@@ -23,7 +23,7 @@ const interview = (url: string): Source => ({ label: t('创作者访谈'), url }
 const amy = 'https://music.fanplus.co.jp/news/20190413321e430f7';
 const elma = 'https://sp.universal-music.co.jp/yorushika/elma/';
 
-const chapters: Chapter[] = [
+export const chapters: readonly Chapter[] = [
   {
     key: 'prologue',
     id: '6',

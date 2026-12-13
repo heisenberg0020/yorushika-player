@@ -37,6 +37,8 @@ import {closeOnlinePlayer} from './online/online-player-dock.js';
 import {PlaybackStatistics} from './playback/playback-statistics.js';
 import {mountPersonalStory} from './story/personal-story.js';
 import {syncDialogTitlebar} from './shell/dialog-titlebar.js';
+import { albumForSong } from './video/film-shelf.js';
+import { openSongAtlas, hasSongAtlas } from './story/song-atlas.js';
 import {mountStoryCue} from './story/story-cue.js';
 import {mountSidebarToggle} from './shell/sidebar-toggle.js';
 import {applySeekColors} from './playback/seek-colors.js';
@@ -100,7 +102,20 @@ player.audio.addEventListener('playing',closeOnlinePlayer);player.video.addEvent
 const audioAnalysis=new SharedAudioAnalysis(player);
 mountPlayerSpectrum(player,document.querySelector<HTMLElement>('.player')!,audioAnalysis);
 const videoSubtitles=new VideoSubtitles(player,window.library,notify,false);
-const catalogView=new CatalogView((item,queue)=>{if(item.kind==='mv'){mvOrigin=null;void player.play(item,queue);open('now');}else void player.play(item,queue);},window.collection,playCatalogOnline,playCatalogMv);
+const catalogView=new CatalogView((item,queue)=>{if(item.kind==='mv'){mvOrigin=null;void player.play(item,queue);open('now');}else void player.play(item,queue);},window.collection,playCatalogOnline,playCatalogMv,showSongAtlas);
+function showSongAtlas(releaseId: string, track: string) {
+ openSongAtlas(releaseId,track,{
+  openRelease(id) {
+   catalogView.openRelease(id);
+   if (route === 'catalog') {
+    render();
+    document.querySelector('main')!.scrollTop = 0;
+   } else open('catalog');
+  },
+  openStory: () => open('story'),
+  showFilms: (id,title) => { void playCatalogMv(title,'ヨルシカ',id); },
+ });
+}
 const playbackTransition = new PlaybackTransition();
 if(localStorage.getItem('lyrics-translation')===null)localStorage.setItem('lyrics-translation','true');
 const lyricsView=new LyricsView(window.collection,notify);
@@ -328,7 +343,19 @@ function render(){
   if(search)search.oninput=()=>{query=search.value;const kind=importKind;const items=records.filter(item=>item.kind===kind&&item.name.toLowerCase().includes(query.toLowerCase()));element('results').innerHTML=items.length?rows(items):localizedMarkup`<p>没有找到匹配的文件。</p>`;bindRows()};
  }
  if(route==='now')element('close-player').onclick=closePlayer;
- if(route==='now'&&player.current)mountStoryCue(page.querySelector<HTMLElement>('.section-heading')!,player.current.id,player.current.name);
+ if(route==='now'&&player.current){
+  const heading=page.querySelector<HTMLElement>('.section-heading')!;
+  mountStoryCue(heading,player.current.id,player.current.name);
+  const song=albumForSong(player.current);
+  if(song && hasSongAtlas(song.releaseId,song.track)){
+   const atlas=document.createElement('button');
+   atlas.className='quiet now-atlas';
+   atlas.textContent=t('作品图录');
+   atlas.setAttribute('aria-haspopup','dialog');
+   atlas.onclick=()=>showSongAtlas(song.releaseId,song.track);
+   heading.insertBefore(atlas,heading.querySelector('#close-player'));
+  }
+ }
  if(route==='now'&&player.current){mountListeningMode(page);}
  if(route==='now'){const button=document.createElement('button');button.className='icon-button playback-settings';button.innerHTML=icon('settings');button.title=t('歌词设置');button.setAttribute('aria-label',t('歌词设置'));button.onclick=()=>{settingsView.category='lyrics';open('settings');};page.append(button);}
 

@@ -1,4 +1,6 @@
 export const supplementalTranslations:Record<string,readonly [string,string]> = {
+  "作品图录": ["作品図録", "Song atlas"],
+  "打开《{1}》的作品图录": ["「{1}」の作品図録を開く", "Open song atlas for {1}"],
   "请先暂停正在播放的 B 站视频。": ["先に Bilibili 動画を一時停止してください。", "Pause the Bilibili video first."],
   "歌曲影像": ["楽曲の映像", "Song films"],
   "影像": ["映像", "Films"],
@@ -1141,6 +1143,70 @@ export const supplementalTranslations:Record<string,readonly [string,string]> = 
   "官方资料": [
     "公式資料",
     "Official Sources"
+  ],
+  "序章 · 寄往艾尔玛的木箱": [
+    "序章 · エルマに届いた木箱",
+    "Prologue · A wooden box for Elma"
+  ],
+  "《だから僕は音楽を辞めた》与《エルマ》围绕艾米和艾尔玛展开。一只寄到艾尔玛手中的木箱装着离开音乐的青年写下的歌、词稿与书信，两张唱片由此以倒叙的方式形成前后呼应。": [
+    "『だから僕は音楽を辞めた』と『エルマ』の物語の中心にいるのは、エイミーとエルマです。エルマのもとに届いた木箱には、音楽を辞めた青年の歌、詞の草稿、手紙が収められていました。過去をたどるうちに、二枚のアルバムが響き合います。",
+    "The story of That’s Why I Gave Up on Music and Elma revolves around Amy and Elma. A wooden box arrives for Elma, filled with songs, lyric drafts and letters from a young man who left music behind. As the story looks back, the two records echo each other."
+  ],
+  "第一章 · 东京街角、咖啡与夏夜": [
+    "第一章 · 東京の街角、珈琲と夏の夜",
+    "Chapter 1 · Tokyo street corners, coffee and summer nights"
+  ],
+  "艾米与艾尔玛的相遇": [
+    "エイミーとエルマの出会い",
+    "How Amy met Elma"
+  ],
+  "在东京靠打工维生却始终不被世俗认可的创作岁月里，艾米与艾尔玛在街角与咖啡馆之间因音乐结缘。关于写诗、咖啡与夏夜月光的曲目，记下了两人共同度过的时光。": [
+    "東京でアルバイトをしながら、なかなか世に認められずに創作を続けるエイミー。街角や喫茶店を舞台に、音楽が彼とエルマを結びます。詩作、珈琲、夏の月夜を歌った曲に、二人で過ごした時間が刻まれています。",
+    "Amy works part-time in Tokyo, struggling to find an audience for his music. On street corners and in cafés, music brings him and Elma together. Their time together lives on in songs about writing poetry, coffee and moonlit summer nights."
+  ],
+  "第二章 · 雨后的街与告别之意": [
+    "第二章 · 雨上がりの街と別れの予感",
+    "Chapter 2 · Streets after the rain and a hint of goodbye"
+  ],
+  "五月与六月的游行": [
+    "五月と六月のパレード",
+    "A parade through May and June"
+  ],
+  "告别前的五月与六月——窗边的花绿青、雨后写下的街景、白昼般的夜色与喧闹游行。艾米逐渐感到自己与世界的格格不入，萌生了抛下一切、离开音乐的念头。": [
+    "別れを前にした五月と六月。窓辺の花緑青、雨上がりに書いた街、昼のように明るい夜と賑やかなパレード。エイミーは次第に周囲との隔たりを感じ、すべてを置いて音楽を辞めようと考え始めます。",
+    "May and June pass before the farewell. Emerald green at the window, streets written down after rain, a night bright as day, a noisy parade. Feeling increasingly out of step with the world, Amy begins to think about leaving everything behind, including music."
+  ],
+  "第三章 · 瑞典尽头的最后一封信": [
+    "第三章 · スウェーデンの旅の果ての手紙",
+    "Chapter 3 · The last letter from Sweden"
+  ],
+  "离开、远行与写给她的歌": [
+    "旅立ちと彼女に宛てた歌",
+    "A journey and the songs he wrote for her"
+  ],
+  "踏上北欧瑞典旅途的艾米，在人生最后一段时光里把旅途风景与对过去的回望写成歌与书信寄给艾尔玛，最终以《エルマ》与《だから僕は音楽を辞めた》留下告别与回音。": [
+    "晩年のエイミーはスウェーデンを旅し、道中の景色や過去の記憶を歌と手紙にしてエルマに送ります。「エルマ」と「だから僕は音楽を辞めた」には、別れとその余韻が残ります。",
+    "Near the end of his life, Amy travels through Sweden. He sends Elma songs and letters filled with passing landscapes and memories. His farewell lingers in “Elma” and “That’s Why I Gave Up on Music”."
+  ],
+  "第四章 · 沿着足迹启程的艾尔玛": [
+    "第四章 · エルマ、足跡をたどる旅へ",
+    "Chapter 4 · Elma follows his footsteps"
+  ],
+  "车窗、雨天与森林教堂": [
+    "車窓、雨の日と森の教会",
+    "Train windows, rainy days and a forest church"
+  ],
+  "视角切换至收到木箱的艾尔玛。她搭上列车穿过车窗外的风景，在雨天、街景与森林教堂之间追寻艾米曾经驻足的地方，把对“不在之人”的思念写进日记与旋律。": [
+    "木箱を受け取ったエルマの視点に移ります。列車に乗り、雨の街や森の教会にエイミーが立ち寄った場所を探す彼女。もういない人への思いを日記と旋律に残します。",
+    "The story turns to Elma, who has received the box. From a train window, on rainy streets and in a forest church, she searches for places Amy once visited. Her longing for someone now absent finds its way into diary entries and melodies."
+  ],
+  "第五章 · 湖畔、鹦鹉螺与回声": [
+    "第五章 · 湖畔、ノーチラスと残響",
+    "Chapter 5 · The lakeshore, Nautilus and echoes"
+  ],
+  "旅途走到湖畔与海边，艾尔玛不再只是追忆者，而是在模仿与追寻之中写下了属于自己的歌——以《エイミー》遥遥回应《エルマ》，最终沉入《ノーチラス》的深海与月光。": [
+    "湖畔から海辺へ。エルマは思い出をたどり、彼に倣いながら、自分の歌を書き始めます。「エルマ」に遠くから「エイミー」で応え、やがて「ノーチラス」の深海と月明かりに沈んでいきます。",
+    "From the lake to the sea, Elma moves beyond remembering Amy. Following his example, she begins to write her own songs. “Amy” answers “Elma” from afar, and the journey sinks into the moonlit depths of “Nautilus”."
   ],
   "序章 · 作品背景": [
     "序章 · 作品の背景",

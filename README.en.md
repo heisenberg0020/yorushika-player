@@ -73,6 +73,7 @@ Video import accepts ordinary files or a Bilibili download cache directory. Bili
 
 ## Usage
 
+- **Song atlas** — Open a track on *だから僕は音楽を辞めた* or *エルマ* to bookmark a page, revisit a discovered chapter, or see related films. Matching track numbers aid navigation. Turning a page never unlocks a chapter.
 - **Song films** — Choose MV on the player bar or Films beside an album track. Preview a version, then close to resume the song. Stars stay on this device. Use `Artist - Title [LIVE 2024 Show]` for local recordings or link them manually in the video list.
 - **Lyrics and artwork**: play a local track and search under Online links. Local lyric import is in Settings; MV lyric timing can be adjusted from the player bar. Online services can change or become unavailable.
 - **Bilibili cache**: select the download directory, then an output directory. Original cache files are retained; large videos need sufficient disk space.
