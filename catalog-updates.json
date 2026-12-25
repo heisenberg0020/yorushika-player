@@ -1,7 +1,22 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14",
-  "releases": [],
-  "descriptions": {},
-  "appleMusicUrls": {}
+  "updatedAt": "2026-12-25",
+  "releases": [
+    {
+      "id": "remote-apple-6845415625",
+      "name": "unravel",
+      "date": "2026-12-23",
+      "category": "band",
+      "tracks": [
+        "unravel"
+      ],
+      "source": "https://music.apple.com/album/6845415625"
+    }
+  ],
+  "descriptions": {
+    "remote-apple-6845415625": "ヨルシカ于 2026-12-23 发行的作品，共收录 1 首曲目。"
+  },
+  "appleMusicUrls": {
+    "remote-apple-6845415625": "https://music.apple.com/album/6845415625"
+  }
 }
